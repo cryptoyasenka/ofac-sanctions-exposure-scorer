@@ -2,7 +2,9 @@
 
 ONNX model that scores a wallet address on its exposure to OFAC-sanctioned entities (Tornado Cash mixers, sanctioned DPRK/Iran/Russia clusters, SDN list addresses) via on-chain graph proximity and tainted-flow analysis. Built for exchanges, DeFi protocols, wallets, and compliance middlewares that need a fast pre-interaction sanctions gate.
 
+- **Hub:** https://hub.opengradient.ai/models/NT_Kljxpd20dIof/ofac-sanctions-exposure-scorer
 - **Release:** 1.00
+- **Model CID:** `83iCQbzPEKYT2AV2A460cSEt6Jn0STM0n8RJc0Loqz0`
 - **Category:** Risk Models
 - **License:** MIT
 
